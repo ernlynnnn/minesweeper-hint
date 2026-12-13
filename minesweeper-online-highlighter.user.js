@@ -294,7 +294,7 @@
 
     const { cells, gameOver } = readBoard();
     if (cells.length === 0) {
-      updatePanel("Waiting for a board…");
+      updatePanel("Waiting for a board...");
       return;
     }
     if (gameOver) {
